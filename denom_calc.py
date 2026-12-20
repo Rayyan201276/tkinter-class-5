@@ -33,11 +33,11 @@ label1.place(relx=0.5, y=340, anchor=CENTER)
 
 
 def msg():
-    MsgBox = messagebox.showinfo(
+    MsgBox = messagebox.askyesno(
         "Alert",
         "Do you want to calculate the denomination count?"
     )
-    if MsgBox == "ok":
+    if MsgBox:
         topwin()
 
 
